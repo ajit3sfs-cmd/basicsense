@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Simple Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #111827;
+      background: #f4f5f7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: white;
+      padding: 2.5rem 1.5rem 3rem;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.1rem; margin-bottom: 0.5rem; }
+    header p { opacity: 0.9; max-width: 620px; margin: 0.5rem auto 0; }
+
+    nav {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    nav a:hover { background: rgba(255,255,255,0.15); }
+
+    main {
+      max-width: 900px;
+      margin: -2rem auto 3rem;
+      padding: 0 1.5rem 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 1rem;
+      padding: 1.5rem 1.5rem 1.75rem;
+      box-shadow: 0 18px 40px rgba(15,23,42,0.12);
+      margin-bottom: 1.5rem;
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      color: #111827;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6366f1;
+      background: #eef2ff;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    .post-list { display: flex; flex-direction: column; gap: 1rem; }
+
+    .post-preview h3 {
+      margin-bottom: 0.25rem;
+      font-size: 1.1rem;
+    }
+
+    .post-meta {
+      font-size: 0.8rem;
+      color: #6b7280;
+      margin-bottom: 0.3rem;
+    }
+
+    .post-preview p { font-size: 0.95rem; color: #374151; }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 0.4rem;
+      font-size: 0.9rem;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .read-more:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      padding: 1.5rem 1rem 2rem;
+      color: #6b7280;
+    }
+
+    footer a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Simple Blog</h1>
+    <p>Thoughts, notes and experiments. A minimal blog built with just HTML & CSS.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <span class="tag">Latest posts</span>
+      <h2>Recent Articles</h2>
+
+      <div class="post-list">
+        <article class="post-preview">
+          <h3><a href="post1.html" class="read-more">First Blog Post</a></h3>
+          <p class="post-meta">Published: 16 November 2025 · 3 min read</p>
+          <p>
+            A short introduction to this blog and what you plan to write about.
+            Click to read the full post.
+          </p>
+        </article>
+
+        <article class="post-preview">
+          <h3><a href="post2.html" class="read-more">Another Post Example</a></h3>
+          <p class="post-meta">Published: 17 November 2025 · 4 min read</p>
+          <p>
+            A second sample article to show how multiple posts look in the list.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <span class="tag">Subscribe</span>
+      <h2>Stay in the loop</h2>
+      <p>
+        You can put a newsletter form here later, or simply invite people to follow you on social media.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name · Built with HTML & CSS · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
